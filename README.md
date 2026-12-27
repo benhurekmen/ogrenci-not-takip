@@ -28,4 +28,9 @@ g++ -std=c++17 yazilim_giris.cpp -o not_sistemi
 
 # Etkileşimli menüyü başlatmak için:
 ./not_sistemi
+## Google Colab
 
+Projenin çalıştırılabilir sürümüne, örnek çıktılarına ve Pytest
+test sonuçlarına aşağıdaki bağlantıdan ulaşabilirsiniz.
+
+[Google Colab'da Çalıştır](https://colab.research.google.com/drive/1cJG495XTa4QOX7JtLSnpZ1bPQaroDsdT)
