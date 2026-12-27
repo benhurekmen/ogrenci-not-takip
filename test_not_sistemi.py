@@ -1,4 +1,4 @@
-%%writefile test_not_sistemi.py
+
 import subprocess
 import csv
 import os
